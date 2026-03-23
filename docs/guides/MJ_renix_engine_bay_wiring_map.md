@@ -44,23 +44,22 @@ ECU --> DIST
 
 ## Major Power Paths
 
-  Source       Destination     Notes
-  ------------ --------------- ----------------------
-  Battery      Starter Relay   Main vehicle power
-  Relay        Starter         Cranking current
-  Alternator   Relay           Charge return
-  Relay        Fusible Links   Vehicle distribution
+  | Source      | Destination     | Notes                |
+  |-------------|----------------|----------------------|
+  | Battery     | Starter Relay   | Main vehicle power   |
+  | Relay       | Starter         | Cranking current     |
+  | Alternator  | Relay           | Charge return        |
+  | Relay       | Fusible Links   | Vehicle distribution |
 
 ## Sensor Connections (Simplified)
-
-  Sensor        Function
-  ------------- -------------------------
-  TPS           Throttle position input
-  MAP           Engine load measurement
-  IAC           Idle speed control
-  CTS           Engine temperature
-  Oil Sender    Oil pressure gauge
-  Distributor   Ignition timing signal
+| Sensor      | Function                  |
+|-------------|---------------------------|
+| TPS         | Throttle position input   |
+| MAP         | Engine load measurement   |
+| IAC         | Idle speed control        |
+| CTS         | Engine temperature        |
+| Oil Sender  | Oil pressure gauge        |
+| Distributor | Ignition timing signal    |
 
 ## Notes
 

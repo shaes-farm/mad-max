@@ -43,12 +43,12 @@ MAN --> HVAC
 
 ## Vacuum Routing Guidelines
 
-  Component       Vacuum Source
-  --------------- ------------------------------------
-  MAP Sensor      Direct manifold vacuum
-  Brake Booster   Manifold vacuum via check valve
-  CCV System      Rear valve cover to manifold
-  HVAC Controls   Manifold via reservoir/check valve
+  | Component      | Vacuum Source                        |
+  | -------------- | ------------------------------------ |
+  | MAP Sensor     | Direct manifold vacuum               |
+  | Brake Booster  | Manifold vacuum via check valve      |
+  | CCV System     | Rear valve cover to manifold         |
+  | HVAC Controls  | Manifold via reservoir/check valve   |
 
 ## Clean Engine Bay Strategy
 
