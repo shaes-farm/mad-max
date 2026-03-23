@@ -6,10 +6,10 @@ This document tracks all financial aspects of the restoration project. Monitor s
 
 **Budget Target:** $3,000 - $5,000  
 **Budget with 20% Contingency:** $3,600 - $6,000  
-**Current Parts Spend:** $936.75  
-**Current Tax & Shipping:** $285.74  
-**Total Parts Budget Spend:** $1,222.49  
-**Remaining Budget:** $1,777.51 - $3,777.51
+**Current Parts Spend:** $1,088.30  
+**Current Tax & Shipping:** $344.37  
+**Total Parts Budget Spend:** $1,432.67  
+**Remaining Budget:** $1,567.33 - $3,567.33
 
 **Note:** Tool purchases ($109.78) are tracked separately in [TOOLS_INVENTORY.md](TOOLS_INVENTORY.md) and not included in parts budget.
 
@@ -33,15 +33,15 @@ This document focuses on: Spending by phase, vendor analysis, budget variance, v
 | Phase       | Budgeted Min | Budgeted Max | Actual Spend | Variance       | % of Budget | Status |
 | ----------- | ------------ | ------------ | ------------ | -------------- | ----------- | ------ |
 | **Phase 0** | $52          | $52          | $40.93       | +$11.07        | 79%         | 🟢     |
-| **Phase 1** | $1,180       | $1,760       | $563.61      | +$616.39       | 48%         | 🟢     |
+| **Phase 1** | $1,180       | $1,760       | $715.16      | +$464.84       | 61%         | 🟢     |
 | **Phase 2** | $518         | $1,420       | $325.35      | +$192.65       | 63%         | 🟢     |
 | **Phase 3** | $276         | $1,221       | $0.00        | -              | 0%          | 🟢     |
 | **Phase 4** | $320         | $460         | $5.86        | +$314.14       | 2%          | 🟢     |
 | **Phase 5** | $293         | $308         | $0.00        | -              | 0%          | 🟢     |
-| **TOTAL**   | **$2,639**   | **$5,221**   | **$936.75**  | **+$1,702.25** | **36%**     | 🟢     |
+| **TOTAL**   | **$2,639**   | **$5,221**   | **$1,088.30**| **+$1,550.70** | **41%**     | 🟢     |
 
-**Tax & Shipping:** $285.74 (30% of parts cost - combined orders reduce this percentage)  
-**Grand Total with Tax/Shipping:** $1,222.49
+**Tax & Shipping:** $344.37 (32% of parts cost - combined orders reduce this percentage)  
+**Grand Total with Tax/Shipping:** $1,432.67
 
 **Status Key:**
 
@@ -57,9 +57,9 @@ This document focuses on: Spending by phase, vendor analysis, budget variance, v
 
 | Category                      | Budgeted         | Actual        | Variance       | % of Total |
 | ----------------------------- | ---------------- | ------------- | -------------- | ---------- |
-| **Safety & Structural**       | $1,180-1,760     | $563.61       | +$616.39       | 61%        |
+| **Safety & Structural**       | $1,180-1,760     | $715.16       | +$464.84       | 65%        |
 | Exhaust system                | $360-445         | $0.00         | -              |            |
-| Brakes                        | $200-650         | $235.23       | -$35.23        |            |
+| Brakes                        | $200-650         | $386.78       | -$186.78       |            |
 | Steering                      | $80-360          | $88.26        | -$8.26         |            |
 | Door repair                   | $30-210          | $0.00         | -              |            |
 | Floor pan repair              | $85-305          | $0.00         | -              |            |
@@ -115,12 +115,12 @@ This document focuses on: Spending by phase, vendor analysis, budget variance, v
 | Antifreeze (for assessment)   |                  | $13.48        |                |            |
 | Washer fluid                  |                  | $3.68         |                |            |
 |                               |                  |               |                |            |
-| **Tax & Shipping**            | $150-300         | $285.74       | -$135.74       | 23%        |
+| **Tax & Shipping**            | $150-300         | $344.37       | -$194.37       | 24%        |
 | (Detailed by order below)     |                  |               |                |            |
 |                               |                  |               |                |            |
 | **Contingency (Unplanned)**   | $600-1,000       | $0.00         | -              | 0%         |
 |                               |                  |               |                |            |
-| **GRAND TOTAL**               | **$2,639-5,221** | **$1,222.49** | **+$1,416.51** | **100%**   |
+| **GRAND TOTAL**               | **$2,639-5,221** | **$1,432.67** | **+$1,206.33** | **100%**   |
 
 **Note:** Tool purchases ($109.78) tracked separately in [TOOLS_INVENTORY.md](TOOLS_INVENTORY.md) and excluded from this budget.
 
@@ -169,10 +169,10 @@ This document focuses on: Spending by phase, vendor analysis, budget variance, v
 ## PHASE 1: SAFETY & STRUCTURAL
 
 **Budget:** $1,200 - $1,800  
-**Actual Spend (Parts):** $563.61  
-**Tax/Shipping:** $145.69  
-**Total with Tax/Shipping:** $709.30  
-**Variance:** +$490.70 to +$1,090.70 (under budget)
+**Actual Spend (Parts):** $715.16  
+**Tax/Shipping:** $204.32  
+**Total with Tax/Shipping:** $919.48  
+**Variance:** +$280.52 to +$880.52 (under budget)
 
 ### Detailed Expenses
 
@@ -200,7 +200,13 @@ This document focuses on: Spending by phase, vendor analysis, budget variance, v
 | 2026-02-21 | Control arm (lower, driver)          | RockAuto   | 1   | $21.79                                         | $21.79      | Steering   | 337591052 |
 | 2026-02-21 | Control arm (lower, passenger)       | RockAuto   | 1   | $21.79                                         | $21.79      | Steering   | 337591052 |
 | 2026-02-21 | Parking brake cable (rear, re-order) | RockAuto   | 1   | $24.79                                         | $24.79      | Brakes     | 337591052 |
-|            |                                      |            |     | **Parts Subtotal:**                            | **$563.61** |            |           |
+| 2026-03-23 | Brake drums (rear)                   | RockAuto   | 2   | $47.89                                         | $95.78      | Brakes     | 340942542 |
+| 2026-03-23 | Brake shoes (rear, drum-matched)     | RockAuto   | 1   | $29.79                                         | $29.79      | Brakes     | 340942542 |
+| 2026-03-23 | Drum brake adjusting screw (left)    | RockAuto   | 1   | $7.30                                          | $7.30       | Brakes     | 340942542 |
+| 2026-03-23 | Drum brake adjusting screw (right)   | RockAuto   | 1   | $7.16                                          | $7.16       | Brakes     | 340942542 |
+| 2026-03-23 | Brake bleeder screws (x10)           | RockAuto   | 10  | $0.95                                          | $9.50       | Brakes     | 340942542 |
+| 2026-03-23 | Inverted flare plug                  | RockAuto   | 1   | $2.02                                          | $2.02       | Brakes     | 340942542 |
+|            |                                      |            |     | **Parts Subtotal:**                            | **$715.16** |            |           |
 |            |                                      |            |     | **Tax (Parts Geek):**                          | **$20.21**  |            | 31-883336 |
 |            |                                      |            |     | **Tax (RockAuto 335297769):**                  | **$10.08**  |            | 335297769 |
 |            |                                      |            |     | **Tax (RockAuto 335576040):**                  | **$15.58**  |            | 335576040 |
@@ -209,8 +215,10 @@ This document focuses on: Spending by phase, vendor analysis, budget variance, v
 |            |                                      |            |     | **Shipping (RockAuto 335297769):**             | **$17.49**  |            | 335297769 |
 |            |                                      |            |     | **Shipping (RockAuto 335576040):**             | **$56.13**  |            | 335576040 |
 |            |                                      |            |     | **Shipping (RockAuto 337591052, P1 portion):** | **$13.81**  |            | 337591052 |
-|            |                                      |            |     | **Tax/Shipping Total:**                        | **$145.69** |            |           |
-|            |                                      |            |     | **PHASE 1 GRAND TOTAL:**                       | **$709.30** |            |           |
+|            |                                      |            |     | **Tax (RockAuto 340942542):**                  | **$18.67**  |            | 340942542 |
+|            |                                      |            |     | **Shipping (RockAuto 340942542):**             | **$39.96**  |            | 340942542 |
+|            |                                      |            |     | **Tax/Shipping Total:**                        | **$204.32** |            |           |
+|            |                                      |            |     | **PHASE 1 GRAND TOTAL:**                       | **$919.48** |            |           |
 
 **Phase 1 Notes:**
 
@@ -223,6 +231,7 @@ This document focuses on: Spending by phase, vendor analysis, budget variance, v
 - RockAuto order 335576040 large order split across phases (Phase 1: Brakes + Wheels)
 - RockAuto 335297769 combined order across phases with single shipping charge
 - Parts Geek service charge $4.12 (not tax) included in shipping total
+- Rear brake drums (ACDELCO 18B76 x2) ordered after measurement confirmed drums meet spec; matching RAYBESTOS 31PG shoes, adjusting screws, bleeder screws, and flare plug ordered for complete drum brake rebuild
 
 **Major Decisions:**
 
@@ -482,13 +491,13 @@ This document focuses on: Spending by phase, vendor analysis, budget variance, v
 ### Overall Project
 
 **Total Budgeted:** $2,639-5,221 (parts only, excluding tools)  
-**Total Actual Parts Spend:** $1,222.49  
+**Total Actual Parts Spend:** $1,432.67  
 **Total Tools (Separate):** $109.78  
-**Overall Variance:** +$1,416.51 to +$3,998.51 under budget (23-47% of budget spent)
+**Overall Variance:** +$1,206.33 to +$3,788.33 under budget (27-54% of budget spent)
 
 **Budget Status:**
 
-- 🟢 Under budget by $1,416.51 minimum (23% of max budget spent on parts)
+- 🟢 Under budget by $1,206.33 minimum (27% of max budget spent on parts)
 - Four phases started: 0 (complete ✅), 1 (active 🔄), 2 (active 🔄), 4 (partial 🔄)
 - Two phases not started: 3, 5
 - Major expenses still ahead: exhaust system, wiring harness, paint/prep, possible professional labor
@@ -497,8 +506,8 @@ This document focuses on: Spending by phase, vendor analysis, budget variance, v
 **Spending Pattern:**
 
 - Phase 0: $54.77 (assessment supplies only, tools moved to separate tracking)
-- Phase 1: $618.85 (complete brake system rebuild, driveshaft, steering, wheels)
-- Phase 2: $383.43 (drivetrain seals, tune-up, cooling, clutch, ignition, mounts)
+- Phase 1: $919.48 (complete brake system rebuild, driveshaft, steering, wheels, rear drums)
+- Phase 2: $463.12 (drivetrain seals, tune-up, cooling, clutch, ignition, mounts, sensors)
 - Phase 3: $0.00 (not started)
 - Phase 4: $5.86 (brake pedal pads only)
 - Phase 5: $0.00 (not started)
@@ -509,23 +518,23 @@ This document focuses on: Spending by phase, vendor analysis, budget variance, v
 
 | Category                  | Amount        | % of Total | Notes                                                      |
 | ------------------------- | ------------- | ---------- | ---------------------------------------------------------- |
-| Parts - Safety/Structural | $563.61       | 61%        | Driveshaft, complete brake system, steering, wheels        |
+| Parts - Safety/Structural | $715.16       | 65%        | Driveshaft, complete brake system, steering, wheels, brake drums        |
 | Parts - Drivetrain        | $325.35       | 35%        | Seals, mounts, ignition, tune-up, cooling, clutch, sensors |
 | Parts - Electrical        | $0.00         | 0%         | Not started                                                |
 | Parts - Interior          | $5.86         | 1%         | Brake pedal pads                                           |
 | Parts - Final Prep        | $0.00         | 0%         | Not started                                                |
 | Professional Labor        | $0.00         | 0%         | None required yet                                          |
 | Supplies & Consumables    | $41.93        | 5%         | UV dye, antifreeze, washer fluid, RTV, threadlocker        |
-| Tax & Shipping            | $285.74       | 23%        | All vendors combined                                       |
+| Tax & Shipping            | $344.37       | 24%        | All vendors combined                                       |
 | Contingency (Unplanned)   | $0.00         | 0%         | None yet                                                   |
-| **TOTAL (Parts Only)**    | **$1,222.49** | **100%**   |                                                            |
+| **TOTAL (Parts Only)**    | **$1,432.67** | **100%**   |                                                            |
 
 **Notes:**
 
 - Tool purchases ($109.78) tracked separately in [TOOLS_INVENTORY.md](TOOLS_INVENTORY.md) and excluded from this budget
-- Tax & Shipping represents 30% of total spending (slightly high but expected with multiple small orders)
-- Safety/Structural dominates early spending (61%) as expected for Phase 1 brake system rebuild
-- Drivetrain (33%) reflects comprehensive seal replacement and tune-up preparations
+- Tax & Shipping represents 32% of total spending (slightly high but expected with multiple small orders)
+- Safety/Structural dominates early spending (65%) as expected for Phase 1 brake system rebuild
+- Drivetrain (30%) reflects comprehensive seal replacement and tune-up preparations
 
 ---
 
@@ -541,8 +550,8 @@ This document focuses on: Spending by phase, vendor analysis, budget variance, v
 
 | Component                        | Amount      |
 | -------------------------------- | ----------- |
-| Parts & Supplies                 | $936.75     |
-| Tax & Shipping                   | $285.74     |
+| Parts & Supplies                 | $1,088.30   |
+| Tax & Shipping                   | $344.37     |
 | Professional Labor Paid          | $0.00       |
 | DIY Labor Value (@$75/hr)        | $**\_**     |
 | Tools Purchased (residual value) | $109.78     |
@@ -556,9 +565,9 @@ This document focuses on: Spending by phase, vendor analysis, budget variance, v
 
 **Return on Investment:**
 
-- Cash invested in parts: $1,222.49 (to date)
+- Cash invested in parts: $1,432.67 (to date)
 - Cash invested in tools: $109.78 (reusable across fleet)
-- Total cash invested: $1,332.27
+- Total cash invested: $1,542.45
 - Value added: $**\_**
 - ROI: \_\_\_\_%
 
@@ -570,7 +579,7 @@ Track spending by vendor for future reference:
 
 | Vendor                     | Parts Cost    | Tax         | Shipping    | Total Spent   | # Orders | Would Use Again? | Notes                                                    |
 | -------------------------- | ------------- | ----------- | ----------- | ------------- | -------- | ---------------- | -------------------------------------------------------- |
-| RockAuto                   | $790.29       | $77.53      | $146.21     | $1,014.03     | 4        | ✅               | Best prices, wide selection; large orders split shipping |
+| RockAuto                   | $941.84       | $96.20      | $186.17     | $1,224.21     | 5        | ✅               | Best prices, wide selection; large orders split shipping |
 | Home Depot                 | $59.55        | $9.65       | $0.00       | $69.20        | 2        | ✅               | Local pickup, good for tools/supplies                    |
 | Parts Geek                 | $164.95       | $16.09      | $4.12       | $185.16       | 1        | ✅               | New driveshaft, free ship >$99; $4.12 service charge     |
 | AutoZone                   | $23.97        | $4.19       | $0.00       | $28.16        | 1        | ✅               | Local pickup, same-day availability                      |
@@ -578,25 +587,25 @@ Track spending by vendor for future reference:
 | Amazon                     | $0.00         | -           | -           | $0.00         | 0        | TBD              |                                                          |
 | Harbor Freight             | $0.00         | -           | -           | $0.00         | 0        | TBD              | Budget tools                                             |
 | Local Junkyard             | $0.00         | -           | -           | $0.00         | 0        | TBD              | Not yet visited                                          |
-| **TOTAL (Tools Excluded)** | **$1,038.76** | **$107.46** | **$150.33** | **$1,222.49** | **8**    |                  |                                                          |
+| **TOTAL (Tools Excluded)** | **$1,190.31** | **$126.13** | **$190.29** | **$1,432.67** | **9**    |                  |                                                          |
 
 **Note:** Tool purchases ($109.78) tracked separately in [TOOLS_INVENTORY.md](TOOLS_INVENTORY.md)
 
 **Vendor Performance Notes:**
 
-- **RockAuto:** Best prices and selection. Four orders: #335187809 ($70.17 parts, $22.98 ship), #335297769 ($120.91 parts, $34.97 ship, split P1/P2), #335576040 ($470.61 parts, $77.94 ship, split P1/P2/P4), #337591052 ($128.60 parts, $25.98 ship, split P1/P2). Shipping significant but offset by lowest part prices.
+- **RockAuto:** Best prices and selection. Five orders: #335187809 ($70.17 parts, $22.98 ship), #335297769 ($120.91 parts, $34.97 ship, split P1/P2), #335576040 ($470.61 parts, $77.94 ship, split P1/P2/P4), #337591052 ($128.60 parts, $25.98 ship, split P1/P2), #340942542 ($151.55 parts, $39.96 ship, P1 rear brake rebuild). Shipping significant but offset by lowest part prices.
 - **Parts Geek:** Competitive on complete assemblies. Order #31-883336 ($164.95 driveshaft). $4.12 service charge (not tax). Free shipping over $99.
 - **Home Depot:** Local pickup, no shipping. Two orders: WH20875375 ($42.91 supplies, $4.85 tax), WH21384422 ($17.16 coolant/washer, $4.80 tax).
 - **AutoZone:** Premium pricing but same-day. Order #210627708473 ($23.97 UV dye).
 
 **Tax & Shipping Breakdown:**
 
-- Total parts cost: $936.75
+- Total parts cost: $1,088.30
 - Tools cost (separate): $109.78
-- Total tax on parts: $107.46 (11.5% avg effective rate)
-- Total shipping: $150.33 (16.1% of parts cost)
-- Combined tax/shipping: $257.79 (27.5% of parts cost)
-- Grand total with tools: $1,332.27
+- Total tax on parts: $126.13 (11.6% avg effective rate)
+- Total shipping: $190.29 (17.5% of parts cost)
+- Combined tax/shipping: $316.42 (29.1% of parts cost)
+- Grand total with tools: $1,542.45
 
 **Optimization Opportunities:**
 
@@ -615,11 +624,11 @@ Track spending by month to monitor cash flow:
 | January 2026  | 0, 1, 2    | $492.85     | $124.45     | $617.30       | $617.30     | Assessment + Phase 1/2 parts ordering                     |
 | January 2026  | 0, 1, 2, 4 | $808.15     | $244.20     | $1,052.35     | $109.78     | Assessment, brake system, drivetrain, tune-up             |
 | February 2026 | 1, 2       | $128.60     | $41.54      | $170.14       | $1,222.49   | Control arms, sensors, starter relay, parking brake cable |
-| March 2026    | 1, 2       | $**\_**     | $**\_**     | $**\_**       | $**\_**     |                                                           |
+| March 2026    | 1          | $151.55     | $58.63      | $210.18       | $1,432.67   | Rear brake rebuild: drums, shoes, adjusting screws, bleeder screws, flare plug    |
 | April 2026    | 3          | $**\_**     | $**\_**     | $**\_**       | $**\_**     |                                                           |
 | May 2026      | 4          | $**\_**     | $**\_**     | $**\_**       | $**\_**     |                                                           |
 | June 2026     | 5          | $**\_**     | $**\_**     | $**\_**       | $**\_**     |                                                           |
-| **Total**     |            | **$936.75** | **$285.74** | **$1,222.49** | **$109.78** |                                                           |
+| **Total**     |            | **$1,088.30** | **$344.37** | **$1,432.67** | **$109.78** |                                                           |
 
 **Cash Flow Notes:**
 
@@ -682,7 +691,7 @@ If this vehicle is used for business/farm purposes, some expenses may be deducti
 
 | Date         | Item              | Amount    | Category            | Deductible? | Notes                          |
 | ------------ | ----------------- | --------- | ------------------- | ----------- | ------------------------------ |
-| Jan-Feb 2026 | Parts restoration | $1,222.49 | Capital improvement | TBD         | Farm use vehicle - consult CPA |
+| Jan-Mar 2026 | Parts restoration | $1,432.67 | Capital improvement | TBD         | Farm use vehicle - consult CPA |
 | Jan 2026     | Tools (separate)  | $109.78   | Tools/Equipment     | TBD         | Reusable across fleet          |
 
 **Note:** Consult with tax professional for guidance on deductibility. Farm vehicles used for livestock management may qualify for Section 179 deduction or farm business expense deductions.
@@ -695,7 +704,7 @@ For insurance purposes, document restoration value:
 
 **Receipts Organized:** YES (digitally + physical copies)  
 **Photos of Work:** IN PROGRESS (documenting on ComancheClub forum)  
-**Total Investment Documented:** $1,332.27 (parts + tools to date)  
+**Total Investment Documented:** $1,542.45 (parts + tools to date)  
 **Estimated Current Value:** $**\_** (pre-restoration + parts added)  
 **Insurance Notified of Improvements:** NO  
 **Date Insurance Updated:** **\_**
@@ -713,15 +722,15 @@ For insurance purposes, document restoration value:
 | Metric                               | Amount                             |
 | ------------------------------------ | ---------------------------------- |
 | **Original Budget Target**           | $3,000-5,000 (parts only)          |
-| **Total Parts & Supplies**           | $936.75                            |
-| **Total Tax & Shipping**             | $285.74                            |
+| **Total Parts & Supplies**           | $1,088.30                          |
+| **Total Tax & Shipping**             | $344.37                            |
 | **Total Professional Labor**         | $0.00                              |
 | **Total Tools Purchased (Separate)** | $109.78                            |
-| **Total Parts Project Cost**         | $1,222.49                          |
-| **Total with Tools**                 | $1,332.27                          |
+| **Total Parts Project Cost**         | $1,432.67                          |
+| **Total with Tools**                 | $1,542.45                          |
 |                                      |                                    |
-| **Budget Variance (Parts)**          | +$1,947.65 to +$3,947.65 remaining |
-| **Budget Status**                    | 🟢 Under Budget (20-40% spent)     |
+| **Budget Variance (Parts)**          | +$1,567.33 to +$3,567.33 remaining |
+| **Budget Status**                    | 🟢 Under Budget (27-54% spent)     |
 
 ### Value Created
 
@@ -771,5 +780,5 @@ For insurance purposes, document restoration value:
 
 **Document Status:** Active Budget Tracker  
 **Created:** January 2026  
-**Last Updated:** February 21, 2026  
+**Last Updated:** March 23, 2026  
 **Project Complete:** **\_**

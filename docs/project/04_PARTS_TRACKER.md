@@ -5,9 +5,9 @@
 This document tracks all parts needed for the restoration, organized by phase. Use this to plan purchases, track orders, and monitor spending. Update status as parts are ordered, received, and installed.
 
 **Budget Target:** $3,000 - $5,000  
-**Current Parts Spend:** $1,750.94 (excludes tools tracked separately in TOOLS_INVENTORY.md)  
+**Current Parts Spend:** $1,902.49 (excludes tools tracked separately in TOOLS_INVENTORY.md)  
 **Tools Spend:** $95.80 (tracked in TOOLS_INVENTORY.md)  
-**Total Spend:** $1,846.74
+**Total Spend:** $1,998.29
 
 ## Document Relationship
 
@@ -136,15 +136,20 @@ This document focuses on: What to buy, where to buy it, when to buy it, and trac
 | Front brake hoses                           | 2     | $30       | Auto parts           | -                      | 📋     |             | **IF NEEDED** if cracked             |
 | **Rear brakes:**                            |       |           |                      |                        |        |             |                                      |
 | Brake shoes (rear)                          | 1 set | $40       | RockAuto             | RAYBESTOS 481PG        | 📦     | $34.89      | Ordered 2026-01-30                   |
-| Brake drums (rear)                          | 2     | $90       | RockAuto             | -                      | 📋     |             | **IF NEEDED** - measure first        |
+| Brake drums (rear)                          | 2     | $90       | RockAuto             | ACDELCO 18B76          | 🛒     | $95.78      | Ordered 2026-03-23, Order #340942542 |
+| Brake shoes (rear, drum-matched)            | 1 set | $35       | RockAuto             | RAYBESTOS 31PG         | 🛒     | $29.79      | Ordered 2026-03-23, matched to ACDELCO 18B76 drums, Order #340942542 |
 | Wheel cylinder (rear left)                  | 1     | $20       | RockAuto             | RAYBESTOS WC17507      | 📦     | $7.27       | Ordered 2026-01-30                   |
 | Wheel cylinder (rear right)                 | 1     | $20       | RockAuto             | RAYBESTOS WC17508      | 📦     | $7.28       | Ordered 2026-01-30                   |
 | Brake hardware kit (rear)                   | 1 set | $20       | RockAuto             | RAYBESTOS H7149        | 📦     | $5.19       | Ordered 2026-01-30                   |
 | Drum brake self adjuster kit (left)         | 1     | $15       | RockAuto             | RAYBESTOS H2514        | 📦     | $7.54       | Ordered 2026-01-30                   |
 | Drum brake self adjuster kit (right)        | 1     | $15       | RockAuto             | RAYBESTOS H2515        | 📦     | $10.83      | Ordered 2026-01-30                   |
+| Drum brake adjusting screw (left)           | 1     | $10       | RockAuto             | DORMAN HW1523          | 🛒     | $7.30       | Ordered 2026-03-23, Order #340942542 |
+| Drum brake adjusting screw (right)          | 1     | $10       | RockAuto             | DORMAN HW1522          | 🛒     | $7.16       | Ordered 2026-03-23, Order #340942542 |
 | **System components:**                      |       |           |                      |                        |        |             |                                      |
 | Brake fluid (DOT 3/4)                       | 3 qt  | $15       | Auto parts           | $33                    | 📦     |             | For flush                            |
 | Brake lubricant                             | 1     | $5        | RockAuto             | PERMATEX 85188         | 📦     | $2.02       | Ordered 2026-01-30                   |
+| Brake bleeder screws                        | 10    | $10       | RockAuto             | ACDELCO 18K6858        | 🛒     | $9.50       | Ordered 2026-03-23, Qty 10, wholesaler closeout, Order #340942542 |
+| Inverted flare plug                         | 1     | $5        | RockAuto             | EDELMANN 120500        | 🛒     | $2.02       | Ordered 2026-03-23, for brake line capping, Order #340942542 |
 | Master cylinder                             | 1     | $60       | RockAuto             | CENTRIC 13163031       | 📦     | $51.79      | Ordered 2026-01-30                   |
 | Power brake booster check valve             | 1     | $8        | RockAuto             | DORMAN 80189           | 📦     | $3.82       | Ordered 2026-01-30                   |
 | Power brake booster                         | 1     | $60       | RockAuto             | SKP SK5474040          | 📦     | $59.79      | Ordered 2026-02-17                   |
@@ -164,7 +169,7 @@ This document focuses on: What to buy, where to buy it, when to buy it, and trac
 | Lug studs (rear, longer)                    | 5     | $5        | RockAuto             | DORMAN 610256          | 📦     | $2.60       | Ordered 2026-01-30                   |
 | Lug studs (rear, alt part #)                | 5     | $5        | RockAuto             | DORMAN 610256 (981881) | 📦     | $2.60       | Ordered 2026-01-30                   |
 
-**Brake System Subtotal:** $200-650 estimated | $420.49 actual
+**Brake System Subtotal:** $200-650 estimated | $572.04 actual
 
 **Sourcing Notes:**
 
@@ -250,7 +255,7 @@ This document focuses on: What to buy, where to buy it, when to buy it, and trac
 
 ---
 
-**PHASE 1 TOTAL:** $1,608-2,185 estimated | $1,288.19 actual
+**PHASE 1 TOTAL:** $1,608-2,185 estimated | $1,439.74 actual
 
 ---
 
@@ -625,17 +630,17 @@ This document focuses on: What to buy, where to buy it, when to buy it, and trac
 | Phase       | Description            | Min Estimate | Max Estimate | Actual Spend  | Variance     |
 | ----------- | ---------------------- | ------------ | ------------ | ------------- | ------------ |
 | **Phase 0** | Planning & Assessment  | $52          | $52          | $23.97        | -$28.03      |
-| **Phase 1** | Safety & Structural    | $1,608       | $2,185       | $1,288.19     | Savings      |
+| **Phase 1** | Safety & Structural    | $1,608       | $2,185       | $1,439.74     | Savings      |
 | **Phase 2** | Drivetrain Reliability | $518         | $1,420       | $455.56       | Savings      |
 | **Phase 3** | Electrical Systems     | $276         | $1,221       | $0.00         | TBD          |
 | **Phase 4** | Cab & Interior         | $320         | $460         | $0.00         | TBD          |
 | **Phase 5** | Final Prep & Testing   | $293         | $308         | $0.00         | TBD          |
-| **TOTAL**   |                        | **$3,067**   | **$5,646**   | **$1,750.94** | **On Track** |
+| **TOTAL**   |                        | **$3,067**   | **$5,646**   | **$1,902.49** | **On Track** |
 
 **Target Budget:** $3,000 - $5,000  
 **Contingency (20%):** $600 - $1,000  
 **Total with Contingency:** $3,600 - $6,000  
-**Remaining Budget:** $1,249.06 - $3,249.06
+**Remaining Budget:** $1,097.51 - $3,097.51
 
 **Note:** Tool purchases ($95.80) tracked separately in TOOLS_INVENTORY.md and not included in parts budget.
 
@@ -810,6 +815,6 @@ Track when parts are installed:
 ---
 
 **Document Status:** Active Parts Tracker  
-**Last Updated:** February 21, 2026  
+**Last Updated:** March 23, 2026  
 **Next Review:** Update after each purchase and at end of each phase  
 **Related Documents:** TOOLS_INVENTORY.md (for tool tracking)
